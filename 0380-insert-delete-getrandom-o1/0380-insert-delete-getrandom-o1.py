@@ -4,10 +4,10 @@ class RandomizedSet:
         self.RandomisedSet = set()
 
     def insert(self, val: int) -> bool:
-        if val not in self.RandomisedSet:
-            self.RandomisedSet.add(val)
-            return True
-        return False
+        if val in self.RandomisedSet:
+            return False
+        self.RandomisedSet.add(val)
+        return True
 
     def remove(self, val: int) -> bool:
         if val in self.RandomisedSet:
