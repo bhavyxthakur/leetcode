@@ -9,10 +9,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0001-two-sum](https://github.com/bhavyxthakur/leetcode/tree/master/0001-two-sum) |
 | [0045-jump-game-ii](https://github.com/bhavyxthakur/leetcode/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/bhavyxthakur/leetcode/tree/master/0055-jump-game) |
+| [0380-insert-delete-getrandom-o1](https://github.com/bhavyxthakur/leetcode/tree/master/0380-insert-delete-getrandom-o1) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/bhavyxthakur/leetcode/tree/master/0001-two-sum) |
+| [0380-insert-delete-getrandom-o1](https://github.com/bhavyxthakur/leetcode/tree/master/0380-insert-delete-getrandom-o1) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -23,4 +25,16 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [0045-jump-game-ii](https://github.com/bhavyxthakur/leetcode/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/bhavyxthakur/leetcode/tree/master/0055-jump-game) |
+## Math
+|  |
+| ------- |
+| [0380-insert-delete-getrandom-o1](https://github.com/bhavyxthakur/leetcode/tree/master/0380-insert-delete-getrandom-o1) |
+## Design
+|  |
+| ------- |
+| [0380-insert-delete-getrandom-o1](https://github.com/bhavyxthakur/leetcode/tree/master/0380-insert-delete-getrandom-o1) |
+## Randomized
+|  |
+| ------- |
+| [0380-insert-delete-getrandom-o1](https://github.com/bhavyxthakur/leetcode/tree/master/0380-insert-delete-getrandom-o1) |
 <!---LeetCode Topics End-->
