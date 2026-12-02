@@ -10,10 +10,10 @@ class RandomizedSet:
         return True
 
     def remove(self, val: int) -> bool:
-        if val in self.RandomisedSet:
-            self.RandomisedSet.remove(val)
-            return True
-        return False
+        if val not in self.RandomisedSet:
+            return False
+        self.RandomisedSet.remove(val)
+        return True
         
     def getRandom(self) -> int:
         return random.choice(list(self.RandomisedSet))
