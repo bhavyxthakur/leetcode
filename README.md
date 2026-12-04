@@ -9,6 +9,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0001-two-sum](https://github.com/bhavyxthakur/leetcode/tree/master/0001-two-sum) |
 | [0045-jump-game-ii](https://github.com/bhavyxthakur/leetcode/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/bhavyxthakur/leetcode/tree/master/0055-jump-game) |
+| [0238-product-of-array-except-self](https://github.com/bhavyxthakur/leetcode/tree/master/0238-product-of-array-except-self) |
 | [0380-insert-delete-getrandom-o1](https://github.com/bhavyxthakur/leetcode/tree/master/0380-insert-delete-getrandom-o1) |
 ## Hash Table
 |  |
@@ -37,4 +38,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0380-insert-delete-getrandom-o1](https://github.com/bhavyxthakur/leetcode/tree/master/0380-insert-delete-getrandom-o1) |
+## Prefix Sum
+|  |
+| ------- |
+| [0238-product-of-array-except-self](https://github.com/bhavyxthakur/leetcode/tree/master/0238-product-of-array-except-self) |
 <!---LeetCode Topics End-->
